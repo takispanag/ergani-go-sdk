@@ -1,5 +1,3 @@
-//go:build ignore
-
 // Command check_readme compiles every Go code block of the README.
 //
 // The examples of a README are the first thing a new user copies, so a
@@ -9,7 +7,7 @@
 //
 // Usage:
 //
-//	go run scripts/check_readme.go [path/to/README.md]
+//	go run ./tools/check_readme [path/to/README.md]
 package main
 
 import (

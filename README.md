@@ -837,7 +837,10 @@ ergani-go-sdk/
 │   └── schema/       the schemas of the Ministry
 ├── cmd/ergani-example/
 ├── testdata/         the reference payloads of the Ministry
-└── tools/generate/   the generator of the models
+├── docs/             the design notes and the roadmap
+└── tools/
+    ├── generate/     the generator of the models
+    └── check_readme/ compiles the examples of this README
 ```
 
 The E8 overtime form was replaced by the working time overtime declarations,
@@ -998,7 +1001,7 @@ format shows up in the diff of a pull request. The examples of this file are
 compiled by the CI as well, so the documentation cannot drift away from the
 code.
 
-The roadmap of the work still ahead lives in [ROADMAP.md](ROADMAP.md).
+The roadmap of the work still ahead lives in [ROADMAP.md](docs/ROADMAP.md).
 
 ## Compatibility
 

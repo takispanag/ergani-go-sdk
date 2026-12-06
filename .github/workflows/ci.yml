@@ -56,7 +56,7 @@ jobs:
           go-version: '1.24'
 
       - name: Compile the README examples
-        run: go run scripts/check_readme.go
+        run: go run ./tools/check_readme
 
   generated:
     name: Generated code

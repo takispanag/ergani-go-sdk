@@ -52,7 +52,7 @@ lint:
 
 ## readme: compile every Go example of the README
 readme:
-	$(GO) run scripts/check_readme.go
+	$(GO) run ./tools/check_readme
 
 ## generate: write the Go code of the declarations
 generate:
